@@ -2,8 +2,7 @@
 
 ## Project Overview
 
-This project demonstrates basic Shell scripting
-and Git version control operations.
+This project demonstrates basic Shell scripting and Git version control operations.
 
 ## Technologies Used
 
@@ -39,10 +38,11 @@ Displays basic system information.
 
 Run scripts using:
 
+```bash
 ./scripts/hello.sh
-
 ./scripts/system_info.sh
+```
 
 ## Author
 
-Ajithj kumar
+Ajith Kumar
